@@ -1,4 +1,4 @@
-# ![Scribbles](./src/logo.svg)
+# ![Scribbles](https://github.com/JuanLPalacios/Scribbles/raw/dev/src/logo.svg)
 
 A simple PWA sketching APP for mobile and desktop with custom brushes and multilayer support
 
