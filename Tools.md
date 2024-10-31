@@ -1,95 +1,110 @@
 # Tools
 
-## Draw
-Use this tool to create lines and freehand strokes, keyboard shortcut (B).
- - **brush**: selected brush.
- - **brush width**: regardless of brush the brush width is a normalized measure and displayed as reference guide next to the slider.
- - **color**: color used for the stroke.
- - **alpha**: in broad terms is the opacity/transparency 100% means total opacity but if the brush is non additive means the maximum opacity:
-![draw non additive brush alpha](./images/draw-2-1.jpg)
-while in additive brushes it means the added value per stoke pass.
-![draw brush alpha](./images/draw-2-2.jpg)
+## Draw (B)
+The Draw tool lets you create lines and freehand strokes. Access it quickly using the keyboard shortcut 'B'.
 
-## Erase
-Remove unwanted parts of your drawing. Adjust the eraser size for precise control, keyboard shortcut (E).
- - **brush**: selected brush.
- - **brush width**: regardless of brush the brush width is a normalized measure and displayed as reference guide next to the slider.
- - **alpha**: in broad terms is the subtracted opacity/transparency 100% means total erasure:
-![100% alpha stroke](./images/erase-1-1.jpg)
-while
-![40% alpha stroke](./images/erase-1-2.jpg)
-but if the brush is non additive means the maximum opacity subtracted:
-![erase non additive brush alpha](./images/erase-2-1.jpg)
-while in additive brushes it means the subtracted opacity per stoke pass.
-![erase additive brush alpha](./images/erase-2-2.jpg)
+### Settings
+- **Brush**: Choose from available brush styles
+- **Brush Width**: Adjust stroke size using a normalized scale shown next to the slider
+- **Color**: Select the stroke color
+- **Alpha**: Controls opacity/transparency
+  - Non-additive brushes: Alpha sets maximum opacity per stroke
+    ![draw non additive brush alpha](./images/draw-2-1.jpg)
+  - Additive brushes: Alpha determines opacity added with each pass
+    ![draw brush alpha](./images/draw-2-2.jpg)
 
-## Fill
-Quickly fill enclosed areas with color. Tap inside the area you want to fill, keyboard shortcut (F).
+## Erase (E)
+Remove parts of your artwork with precision using the Eraser tool. Access it using the keyboard shortcut 'E'.
+
+### Settings
+- **Brush**: Select eraser brush style
+- **Brush Width**: Adjust eraser size using normalized scale
+- **Alpha**: Controls erasing strength
+  - 100% alpha results in complete erasure:
+    ![100% alpha stroke](./images/erase-1-1.jpg)
+  - Lower alpha values create partial transparency:
+    ![40% alpha stroke](./images/erase-1-2.jpg)
+  - Non-additive brushes show maximum opacity subtracted:
+    ![erase non additive brush alpha](./images/erase-2-1.jpg)
+  - Additive brushes show subtracted opacity per stroke pass:
+    ![erase additive brush alpha](./images/erase-2-2.jpg)
+
+## Fill (F)
+Quickly fill enclosed areas with color. Simply tap inside the target area. Access using keyboard shortcut 'F'.
+
 ![closed jigsaw puzzle silhouette ](./images/fill-1.jpg)
 ![filled in jigsaw puzzle shape](./images/fill-3.jpg)
- - **color**: color used for the filled in patch.
- - **alpha**: is the opacity of the filled in patch.
- - **tolerance**: refers to the degree of difference tolerated from the initial color as part of the color patch.
-![rim left behind caused by using 0% tolerance](./images/fill-2.jpg)
-![rim disappears by incising the tolerance to 60%](./images/fill-3.jpg)
 
-## Smear
-Blend colors and create smooth transitions. Drag your finger across the areas you want to smear, keyboard shortcut (S).
- - **alpha**: is the opacity of carried over by the smear tool.
- - **hardness**: refers to the degree of the sharpness/smudging the smear will show.
+### Settings
+- **Color**: Choose fill color
+- **Alpha**: Set fill opacity
+- **Tolerance**: Controls how strictly the tool matches adjacent colors
+  - Low tolerance (0%) may leave unfilled edges:
+    ![rim left behind caused by using 0% tolerance](./images/fill-2.jpg)
+  - Higher tolerance (60%) helps prevent gaps:
+    ![rim disappears by incising the tolerance to 60%](./images/fill-3.jpg)
+
+## Smear (S)
+Blend colors and create smooth transitions by dragging across the canvas. Access using keyboard shortcut 'S'.
+
+### Settings
+- **Alpha**: Controls the amount of color picked up and blended
+- **Hardness**: Adjusts blend edge quality
+  - 0%: Soft, diffused edges
+  - 100%: Sharp, defined edges
 
 ![smear comparison for harness 0%, 50% and 100%, an alpha 25% and 100% permutations](./images/smear.gif)
 
-## Cut
-Manipulate specific parts of your artwork, keyboard shortcut (C):
+## Cut (C)
+Manipulate specific areas of your artwork using selection tools. Access using keyboard shortcut 'C'.
 
-### Rectangular Cut
-![rectangle cut in action](./images/rect-cut.gif)
-1. select the rectangle cut fom thl lower options.
-2. Tap and drag to create a rectangular selection.
-3. Use the on-screen controls to move, scale, or rotate the selected area.
+### Selection Types
+1. **Rectangular Cut**
+   ![rectangle cut in action](./images/rect-cut.gif)
+   - Drag to create a rectangular selection
+   - Use on-screen controls for transformation
 
-### Lasso Cut
-![lasso cut in action](./images/laso-cut.gif)
-1. select the lasso cut fom thl lower options.
-2. Draw a freeform shape around the area you want to select.
-3. Use the on-screen controls to move, scale, or rotate the selected area.
+2. **Lasso Cut**
+   ![lasso cut in action](./images/laso-cut.gif)
+   - Draw a freeform selection boundary
+   - Use on-screen controls for transformation
 
-### Move
-drag the selection box to move it around and by taping or clicking outside the selection the changes are applied.
+### Transform Controls
+- **Move**: Drag selection to reposition
+- **Scale**: 
+  ![scale controls](./images/scaling.gif)
+  - Use corner handles to scale proportionally
+  - Use edge handles to scale in one dimension
+- **Rotate/Skew**:
+  ![rotate/skew controls](./images/rotate.gif)
+  - Double-tap/click to toggle rotate/skew mode
+  - Use corner handles to rotate
+  - Use edge handles to skew on X/Y axis
+  - Double-tap/click again to return to scale mode
 
-### Scale
-![scale controls](./images/scaling.gif)
-using the on-screen controls to scale with height or both by using th corner controls.
+## Color Dropper (O)
+Sample colors from your artwork using the Color Dropper tool. Access using keyboard shortcut 'O'.
 
-### Rotate/Skew
-![rotate/skew controls](./images/rotate.gif)
- by double taping on mobile or clicking on desktop on the selection you can switch to rotate and skewing controls using the on-screen controls to skew on the x or y axis or the corner controls to rotate, by double taping again you return to the scale controls.
- 
-## Color Dropper
 ![Color picker/color dropper](./images/dropper.jpg)
-pick a color from the sketch, it can be selected from the current palette click on the plus button an then on the dropper icon, keyboard shortcut (O).
-![Color dropper zoom highlight](./images/dropper-zoom.jpg)
-zoom highlight will show the pixel for better precision.
+
+### Usage
+1. Select from current palette or click the plus button
+2. Click the dropper icon
+3. Use zoom highlight for pixel-perfect sampling:
+   ![Color dropper zoom highlight](./images/dropper-zoom.jpg)
 
 ## Layer Management
-"Layers" icon to open the layer panel is in the lower right corner of the screen.
+Access the layer panel using the Layers icon in the lower right corner.
 
-### Creating and Managing Layers
 ![Layer menu](./images/layer-menu.jpg)
-- Tap the "Layers" icon to open the layer panel.
-- Add new layers by tapping the "+" button.
-- Reorder layers by using the up or down buttons in the list.
-- Remove the current selected layer using the trash can button.
-- Merge down layers by selecting the layer to be merged and taping the push down icon.
 
-### Layer Opacity
-Adjust the opacity of each layer:
-1. Select the layer in the layer panel.
-2. Use the opacity slider to set the desired transparency level (0-100%).
+### Basic Operations
+- Create new layers: Tap "+" button
+- Reorder layers: Use up/down arrows
+- Delete layers: Select layer and tap trash icon
+- Merge down: Select layer and tap merge icon
 
-### Compositing Operations
-Change how layers interact with each other:
-1. Select a layer in the layer panel.
-2. Tap the "Blend Mode" option.
-3. Choose from various modes like Normal, Multiply, Screen, Overlay, etc.
+### Layer Properties
+- **Opacity**: Adjust transparency (0-100%)
+- **Blend Modes**: Change layer interactions
+  - Available modes: Normal, Multiply, Screen, Overlay, etc.

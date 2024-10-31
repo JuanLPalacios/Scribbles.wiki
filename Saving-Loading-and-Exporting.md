@@ -1,39 +1,58 @@
-# Saving Loading and Exporting
+# Saving, Loading, and Exporting
 
 ## Saving and Exporting
-![Save/Export](./images/save-export.jpg)
+![Save/Export Menu](./images/save-export.jpg)
 
-### Local Web Storage Saving
-Save your work locally:
-- Tap the "Save/Export" button from the Main Menu.
-- Click "Save locally".
-or it can be done using the keyboard shortcut (Shift+S) if the app is running from the browser or if installed (Ctrl+S).
+### Local Web Storage
+Save your work to browser storage:
+- Click "Save locally" from the Save/Export menu
+- Keyboard shortcuts:
+  - Browser: `Shift + S`
+  - Installed app: `Ctrl + S`
 
-### Saving in .scribble Format
-Save your work with full layer information:
-1. Tap the "Save/Export" button from the Main Menu.
-2. Choose ".scribble" as the extension.
-3. Enter a file name and tap "download".
-or it can be done using the keyboard shortcut (Shift+ALT+S) if the app is running from the browser or if installed (Ctrl+ALT+S).
+### Save as .scribble
+Save with complete layer information and project data:
+1. Open the Save/Export menu
+2. Select ".scribble" format
+3. Enter filename
+4. Click "Download"
 
-### Exporting to PNG
+Keyboard shortcuts:
+- Browser: `Shift + Alt + S`
+- Installed app: `Ctrl + Alt + S`
+
+### Export as PNG
 Create a flattened image of your artwork:
-1. Tap the "Save/Export" button from the Main Menu.
-2. Choose ".png" as the extension.
-3. Enter a file name and tap "download".
-or it can be done using the keyboard shortcut (Shift+E) if the app is running from the browser or if installed (Ctrl+E).
+1. Open the Save/Export menu
+2. Select ".png" format
+3. Enter filename
+4. Click "Download"
+
+Keyboard shortcuts:
+- Browser: `Shift + E`
+- Installed app: `Ctrl + E`
 
 ## Loading
-![Load](./images/load.jpg)
+![Load Menu](./images/load.jpg)
 
-### Opening external file
-Save your work with full layer information:
-- Tap the "Load Scribble" button from the Main Menu.
-- Tap "Open file".
-- search for the file (.jpg, .png, .scribble).
-or it can be done using the keyboard shortcut (Shift+O) if the app is running from the browser or if installed (Ctrl+O).
+### Open External File
+Import artwork from your device:
+1. Click "Load Scribble" from the main menu
+2. Select "Open file"
+3. Choose a supported file:
+   - .jpg
+   - .png
+   - .scribble
 
-### Loading locally Stored Scribble
-Load your work locally:
-- Tap the "Load" button next to the file.
-or it can be done using the keyboard shortcut (Shift+L) if the app is running from the browser or if installed (Ctrl+L).
+Keyboard shortcuts:
+- Browser: `Shift + O`
+- Installed app: `Ctrl + O`
+
+### Load from Local Storage
+Access previously saved work:
+1. Open the Load menu
+2. Click "Load" next to the desired file
+
+Keyboard shortcuts:
+- Browser: `Shift + L`
+- Installed app: `Ctrl + L`
