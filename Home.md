@@ -1,32 +1,50 @@
 # ![Scribbles](https://github.com/JuanLPalacios/Scribbles/raw/dev/src/logo.svg)
 
-A simple PWA sketching APP for mobile and desktop with custom brushes and multilayer support
+Welcome to Scribbles! This powerful tool allows you to create stunning digital artwork on your mobile device or desktop computer. This manual will guide you through the app's features and functionalities.
 
 ## Install Scribbles
 
 You can install the app from the "Quick Start" modal under the "More Resources" section or from the URL bar.
 
-### Contents
-
-- tools
-  - draw
-  - erase
-  - fill
-  - smear
-  - cut(move/scale/rotate)
-    - rectangular cut
-    - laso cut
-- multilayer support
-  - layer opacity
-  - compositing operations
-- saving
-  - zip-based multilayer format(.scribble)
-  - local web storage saving
-  - export to png
-- custom brushes
-  - solid brushes
-  - texture brushes
-  - marker brushes
-  - pattern brushes
-  - zip-based brush format(.sbr)
-
+## Table of Contents
+- [Introduction](./Introduction.md)
+  - [Scribbles Sections](./Introduction.md/#scribbles-sections)
+    - [Quick Start Modal](./Introduction.md/#quick-start-modal)
+    - [Main Menu](./Introduction.md/#main-menu)
+    - [Sketch View Port](./Introduction.md/#sketch-view-port)
+    - [Tool Bar](./Introduction.md/#tool-bar)
+    - [Layers Menu](./Introduction.md/#layers-menu)
+    - [Tool Menus](./Introduction.md/#tool-menus)
+    - [Full-Screen Toggle (mobile only)](./Introduction.md/#full-screen-toggle-mobile-only)
+  - [Quick Start Modal](./Introduction.md/#quick-start-modal-1)
+    - [Quick Start](./Introduction.md/#quick-start)
+    - [Recent Files](./Introduction.md/#recent-files)
+    - [More Resources](./Introduction.md/#more-resources)
+  - [Config](./Introduction.md/#config)
+- [Tools](./Tools.md)
+  - [Draw](./Tools.md/#draw)
+  - [Erase](./Tools.md/#erase)
+  - [Fill](./Tools.md/#fill)
+  - [Smear](./Tools.md/#smear)
+  - [Cut](./Tools.md/#cut)
+    - [Rectangular Cut](./Tools.md/#rectangular-cut)
+    - [Lasso Cut](./Tools.md/#lasso-cut)
+    - [Move](./Tools.md/#move)
+    - [Scale](./Tools.md/#scale)
+    - [Rotate/Skew](./Tools.md/#rotateskew)
+  - [Layer Management](./Tools.md#layer-management)
+    - [Creating and Managing Layers](./Tools.md/#creating-and-managing-layers)
+    - [Layer Opacity](./Tools.md/#layer-opacity)
+    - [Compositing Operations](./Tools.md/#compositing-operations)
+- [Saving Loading and Exporting](./Saving-Loading-and-Exporting.md)
+  - [Saving and Exporting](./Saving-Loading-and-Exporting.md#saving-and-exporting)
+    - [Local Web Storage Saving](./Saving-Loading-and-Exporting.md/#local-web-storage-saving)
+    - [Saving in .scribble Format](./Saving-Loading-and-Exporting.md/#saving-and-exporting)
+    - [Exporting to PNG](./Saving-Loading-and-Exporting.md/#exporting-to-png)
+  - [Loading](Saving-Loading-and-Exporting.md#loading)
+    - [Opening external file](Saving-Loading-and-Exporting.md#opening-external-file)
+    - [Loading locally stored scribble](Saving-Loading-and-Exporting.md#loading-locally-stored-scribble)
+- [Configuration](./Configuration.md)
+  - [Creating Custom Brushes](./Configuration.md/#creating-custom-brushes)
+  - [Brush Types](./Configuration.md/#brush-types)
+  - [Importing Custom Brushes](./Configuration.md/#importing-custom-brushes)
