@@ -40,7 +40,7 @@ Located at the right of the screen, the Tool Bar contains quick access buttons f
 
 ![Main Menu](./images/main-menu-2.jpg)
 
-Access the [Layers Menu](./Tools.md#layer-management) to manage multiple layers in your project. Here you can add, delete, reorder layers, and adjust layer properties like opacity and blend modes.
+Access the [Layers Menu](../Tools#layer-management) to manage multiple layers in your project. Here you can add, delete, reorder layers, and adjust layer properties like opacity and blend modes.
 
 ## Tool Menus
 
@@ -77,5 +77,5 @@ The Config section allows you to customize your Scribbles experience:
 
 - **Autosave Session**: Set up automatic saving intervals to prevent loss of work.
 - **Double-Click time window**: Sets te time window for taps oc clicks to be considered as a double click.
-- **Edit Brushes**: Manage your custom brush presets and imported brush packs [see more](./Customization.md).
+- **Edit Brushes**: Manage your custom brush presets and imported brush packs [see more](../Customization).
 - **Change Palette**: Manage your custom palette presets and current used palette.
