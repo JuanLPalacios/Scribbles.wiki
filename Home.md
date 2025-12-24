@@ -43,3 +43,7 @@ You can install the app from the "Quick Start" modal under the "More Resources" 
   - [Creating Custom Brushes](./Configuration#creating-custom-brushes)
   - [Brush Types](./Configuration#brush-types)
   - [Importing Custom Brushes](./Configuration#importing-custom-brushes)
+- [Technical Documentation](#technical-documentation)
+  - [Brush Format (v0.3.0)](./Brush-Format-v0.3.0)
+  - [Drawing Format (v0.3.0)](./Drawing-Format-v0.3.0)
+- [Community Resources](./Community-Resources)
